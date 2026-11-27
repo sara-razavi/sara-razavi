@@ -29,10 +29,11 @@ Computer Science graduate from SRBIAU | Interested in AI, Data Science, Software
 
 | Project | Languages | Description |
 |---|---|---|
-| [Personal Portfolio](https://github.com/sara-razavi/personal-portfolio) | HTML, CSS | My personal website with about, projects and contact pages |
+| [Singing Pitch Analyzer](https://github.com/sara-razavi/singing-pitch-analyzer) | Python | Analyzes the pitch and notes of my singing recordings with NumPy, pandas and KMeans |
+| [Plant Care Guide](https://github.com/sara-razavi/plant-care-guide) | Python (Flask), HTML, CSS, JavaScript, SQL | Website that shows how to take care of common house plants |
 | [Handwriting Recognition](https://github.com/sara-razavi/handwriting-recognition) | Python | Recognizes handwritten digits with a KNN model (scikit-learn) |
 | [Student Performance Analyzer](https://github.com/sara-razavi/student-performance-analyzer) | Python | Cleans and analyzes student grades with pandas and NumPy |
-| [Plant Care Guide](https://github.com/sara-razavi/plant-care-guide) | Python (Flask), HTML, CSS, JavaScript, SQL | Website that shows how to take care of common house plants |
+| [Personal Portfolio](https://github.com/sara-razavi/personal-portfolio) | HTML, CSS | My personal website with about, projects and contact pages |
 
 
 ## Projects In Progress ##
