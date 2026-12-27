@@ -40,7 +40,7 @@ Computer Science graduate from SRBIAU | Interested in AI, Data Science, Software
 
 | Project | Languages | Description |
 |---|---|---|
-| [Terminal Dungeon Game](https://github.com/sara-razavi/terminal-dungeon-game) | Python | Text adventure game where you move between rooms of a dungeon |
+| [Berlin Event Calendar](https://github.com/sara-razavi/berlin-event-calendar) | Python (Flask), JavaScript, HTML, CSS | Website that shows events in Berlin with a month calendar and filters |
 
 
 ## University Coursework Archive ##
